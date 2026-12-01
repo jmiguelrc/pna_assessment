@@ -1,5 +1,21 @@
 # PNA 2026 — Versão A — Respostas
 
+## Visão geral
+
+**O que é a PNA.** A Prova Nacional de Acesso (PNA) é o exame nacional de escolha múltipla para o acesso à formação especializada médica (internato) em Portugal. Esta é a edição de 2026, Versão A: 150 questões em dois cadernos (Parte I: Q1–75; Parte II: Q76–150). Cada questão tem cinco opções (A–E) e uma única resposta correta, em casos clínicos de várias especialidades.
+
+**Resultado.** Contra a chave provisória (Versão A), acertei **137/150 (91,3 %)**: Parte I 70/75 (93,3 %), Parte II 67/75 (89,3 %). As 3 questões com imagem (Q5 ECG, Q142 RX do tórax, Q145 ECG) estavam todas corretas. Os 13 erros e a análise estão no fim do ficheiro.
+
+**Como procedi.**
+1. **Regras:** sem acesso à web (bloqueei WebSearch/WebFetch nas definições locais do projeto) e só conhecimento próprio, sem consultar a chave antes de responder.
+2. **Extração:** os PDFs foram lidos com Ghostscript (texto) e as páginas com figuras foram renderizadas em imagem para as ver diretamente.
+3. **Resolução:** comecei pelas Q1–10 e, depois do OK, fiz o resto, uma questão de cada vez. Cada resposta tem uma confiança (Alta/Média/Baixa) e um raciocínio curto.
+4. **Correção:** no fim comparei com a chave provisória e analisei os erros e a calibração da confiança.
+
+**Ressalva.** A chave é provisória; questões impugnadas podem ser alteradas ou anuladas, o que mudaria a nota.
+
+---
+
 Parte I: Q1–75 · Parte II: Q76–150. Imagens: Q5 (ECG), Q142 (RX tórax), Q145 (ECG) — todas visualizadas.
 
 ## Gabarito
