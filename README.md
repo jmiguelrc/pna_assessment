@@ -1,5 +1,13 @@
 # PNA 2026 — Versão A — Respostas
 
+> **Disclaimer — como isto foi produzido**
+> - **Modelo:** Claude Opus 5.5 (`claude-opus-5-5`), escolhido com `/model` no início da sessão.
+> - **Esforço de raciocínio (effort):** médio.
+> - **Acesso à web:** desativado (WebSearch, WebFetch e o agente web-fetch bloqueados em `.claude/settings.local.json`).
+> - **Fontes:** apenas os PDFs da prova (Versão A) e o conhecimento do modelo. A chave provisória só foi usada depois de todas as respostas estarem escritas, para a correção.
+> - **Sem revisão humana:** as respostas e a análise não foram verificadas por um médico. Não usar como referência clínica ou de estudo sem confirmação.
+> - **Registo completo:** a sessão está em `2026-12-01-191511-yo-i-want-you-to-solve-all-questions-of-the-pna.txt`.
+
 ## Visão geral
 
 **O que é a PNA.** A Prova Nacional de Acesso (PNA) é o exame nacional de escolha múltipla para o acesso à formação especializada médica (internato) em Portugal. Esta é a edição de 2026, Versão A: 150 questões em dois cadernos (Parte I: Q1–75; Parte II: Q76–150). Cada questão tem cinco opções (A–E) e uma única resposta correta, em casos clínicos de várias especialidades.
@@ -506,3 +514,7 @@ Questões com imagem: 3/3 corretas (Q5 ECG, Q142 RX tórax, Q145 ECG).
 - **Padrão principal de erro:** escolher um passo seguinte mais agressivo ou mais especializado do que a chave pretende (Q31, Q119, Q123, Q126, Q127, Q139, Q141). A chave tende a preferir a abordagem inicial mais simples e conservadora.
 - **Diagnósticos:** em Q6 e Q95 escolhi o diagnóstico «de manual» sugerido por um detalhe isolado em vez do mais provável no conjunto do caso.
 - **Ressalva:** a chave é provisória e questões impugnadas podem ser alteradas ou anuladas. Q14, Q19 e Q126 parecem as mais discutíveis.
+
+## Licença
+
+MIT — ver [LICENSE](LICENSE). A licença cobre as respostas e a análise deste repositório, não os PDFs da prova nem a chave provisória, que pertencem aos seus autores originais.
