@@ -459,3 +459,34 @@ Parte I: Q1–75 · Parte II: Q76–150. Imagens: Q5 (ECG), Q142 (RX tórax), Q1
 **149 — E.** Baixa estatura familiar com velocidade de crescimento normal e dentro do alvo → sem estudos.
 
 **150 — D.** Celulite/osteomielite com escoriações num adolescente → S. aureus.
+
+## Correção (chave provisória, Versão A)
+
+**Resultado: 137/150 (91,3 %)** — Parte I: 70/75 (93,3 %) · Parte II: 67/75 (89,3 %)
+
+Questões com imagem: 3/3 corretas (Q5 ECG, Q142 RX tórax, Q145 ECG).
+
+### Erros
+
+| Q | Minha | Chave | Confiança que eu tinha | Onde falhei |
+|---|---|---|---|---|
+| 6 | D (Espasmo esofágico difuso) | **B** (DRGE) | Média | Dei peso excessivo ao detalhe da «água fresca»; pirose + IMC 40 + globus = DRGE, o diagnóstico mais comum. |
+| 14 | A (Amoxicilina) | **D** (Oximetazolina) | Baixa | Interpretei como rinossinusite bacteriana; a chave quer descongestionante tópico para desobstruir o meato médio. |
+| 19 | A (Escitalopram) | **E** (Zolpidem) | Média | Li como perturbação de adaptação/ansiedade; a chave trata como insónia aguda reativa a um stressor (hipnótico de curta duração). |
+| 31 | E (RM prostática) | **B** (Biópsia) | Alta | Com PSA 26 a chave avança diretamente para biópsia, sem RM prévia. |
+| 50 | E (TC abdominal) | **A** (Colonoscopia total) | Média | Alteração do trânsito + anemia em doente com antecedente de cancro do sigmoide → colonoscopia para recidiva/lesão metacrónica. |
+| 92 | D (Suspender safinamida) | **E** (Suspender trazodona) | Alta | A chave suspende primeiro a trazodona (fármaco adjuvante não antiparkinsónico), não o IMAO-B. |
+| 95 | D (Polidipsia primária) | **A** (Défice de vasopressina) | Média | DI central apesar de RM normal e Na 130; desvalorizei a ADH indoseável. |
+| 119 | B (Coronariografia) | **D** (Repetir ECG e troponina em 4 h) | Baixa-média | A chave prefere estratificação seriada antes de qualquer exame invasivo/imagem avançada. |
+| 123 | C (Bilirrubina sérica) | **E** (Sem medidas adicionais) | Média-alta | RN de 7 dias, bem, amamentado, icterícia só na face (zona 1 de Kramer) → não precisa de investigação. |
+| 126 | E (TC da face) | **A** (Descongestionante nasal) | Alta | A chave considera trauma facial estável sem deformidade → tratamento sintomático; sobre-investiguei. |
+| 127 | B (Artesunato) | **D** (Soro polieletrolítico) | Alta | Doente desidratado com LRA → fluidoterapia primeiro; malária não confirmada (febre já resolvida). |
+| 139 | D (TC abdominal) | **C** (Protocolo FAST) | Média-alta | No trauma, o FAST vem primeiro na avaliação (mesmo após resposta à fluidoterapia). |
+| 141 | D (EDA com biópsias) | **B** (Impedanciometria com pH-metria) | Média | Confirmar primeiro a suspeita de refluxo alcalino/não ácido. |
+
+### Análise
+
+- **Calibração:** confiança Alta/Média-alta → 109/115 (94,8 %), 6 erros (Q31, Q92, Q123, Q126, Q127, Q139). Confiança Média/Baixa → 28/35 (80,0 %), 7 erros (Q6, Q14, Q19, Q50, Q95, Q119, Q141). A confiança previu bem o acerto, mas houve erros «confiantes» nas questões de passo seguinte.
+- **Padrão principal de erro:** escolher um passo seguinte mais agressivo ou mais especializado do que a chave pretende (Q31, Q119, Q123, Q126, Q127, Q139, Q141). A chave tende a preferir a abordagem inicial mais simples e conservadora.
+- **Diagnósticos:** em Q6 e Q95 escolhi o diagnóstico «de manual» sugerido por um detalhe isolado em vez do mais provável no conjunto do caso.
+- **Ressalva:** a chave é provisória e questões impugnadas podem ser alteradas ou anuladas. Q14, Q19 e Q126 parecem as mais discutíveis.
